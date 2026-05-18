@@ -1,0 +1,179 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Outfit' , sans-serif;
+    font-weight: 400;
+}
+
+.card{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    width: min(432px, 90%);
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+img{
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.card h2 {  
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif', serif; 
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+h1{
+    font-family: 'Young Serif', serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card > p:first-of-type{
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    color: hsl(24, 5%, 18%);
+    margin-bottom: 15px;
+}
+
+.prep-box .time{
+     color: hsl(332, 51%, 32%);
+     font-family: 'Outfit', sans-serif;
+     font-weight: 700;
+     width: 100%;
+     font-size: 12px;
+}
+
+.prep-box{
+    background-color: #FDF7FB;
+    width: 100%;
+    border-radius: 6px;
+    padding: 15px 15px 15px 18px; 
+    margin-bottom: 15px;
+    font-size: 10px;
+}
+
+.preparation-time li::marker{
+    color: hsl(332, 51%, 32%);
+}
+
+.preparation-time li{
+    color: hsl(30, 10%, 34%);
+    margin: 8px;
+}
+
+.prep-box ul{
+    padding-left: 10px;
+}
+
+.ingredients-box ul{
+    padding-left: 4px; 
+    font-family: 'Outfit', sans-serif;
+    font-size: 10px;
+    color: hsl(30, 10%, 34%);
+}
+
+.ingredients-box li{
+    margin: 10px;
+}
+
+.ingredients-box li::marker{
+    color: hsl(14, 45%, 36%);
+    font-size: 8px;
+}
+
+.card hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid hsl(30, 18%, 87%);
+    margin: 16px 0;
+}
+
+.instructions-box li::marker{
+    color: hsl(14, 45%, 36%);
+    font-size: 10px;
+    font-weight: 700;
+    font-family: 'Outfit', sans-serif;
+}
+
+.instructions-box li{
+    font-size: 9px;
+    margin: 10px;
+    padding-left: 10px;
+    color: hsl(30, 10%, 34%);
+    font-family: 'Outfit', sans-serif;
+}
+
+.nutrition-box{
+    width: 100%;
+}
+
+.nutrition-box p{
+    font-family: 'Outfit', sans-serif;
+    font-size: 10px;
+    line-height: 1.5;
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 20px;
+}
+
+.nutrition-table{
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.nutrition-table td{
+    padding: 8px 0;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+    font-family: 'Outfit', sans-serif;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.nutrition-table tr:last-child td{
+    border-bottom: none;
+}
+
+
+.nutrition-table td:first-child{
+   padding-left: 16px;
+   color: hsl(30, 10%, 34%);
+   font-weight: 600;
+}
+
+.nutrition-table td:last-child{
+    color:  hsl(14, 45%, 36%);
+    font-weight: 700;
+    text-align: right;      
+    padding-right: 200px;    
+}
+
+.attribution a:hover { opacity: 0.8; }
+.attribution a:focus-visible {
+     outline: 2px solid hsl(14, 45%, 36%);
+     outline-offset: 3px;
+}
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
